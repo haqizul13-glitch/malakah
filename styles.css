@@ -1,0 +1,645 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    text-align: center;
+    padding: 20px;
+}
+
+header {
+    margin-bottom: 20px;
+}
+
+.logo {
+    width: 100px;
+    height: auto;
+}
+
+h1 {
+    font-size: 1.5em;
+    color: #333;
+}
+
+.buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.button {
+    background-color: #2c3e50;
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 80%;
+    font-size: 1em;
+}
+
+.button:hover {
+    background-color: #34495e;
+}
+
+/* Resetting default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    text-align: center;
+    padding: 20px;
+    color: #333;
+}
+
+/* Header styling */
+header {
+    margin-bottom: 20px;
+}
+
+.logo {
+    width: 100px;
+    height: auto;
+    border: 2px solid red;
+
+}
+
+}
+
+h1 {
+    font-size: 1.5em;
+    color: #4a90e2;
+    margin-top: 10px;
+}
+
+/* Buttons container */
+.buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Button styling */
+.button {
+    background-color: #2c3e50;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    width: 80%;
+    font-size: 1.1em;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+/* Hover effect on button */
+.button:hover {
+    background-color: #34495e;
+    transform: scale(1.05);
+}
+
+/* Media query for responsiveness */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 1.2em;
+    }
+
+    .buttons {
+        gap: 10px;
+    }
+
+    .button {
+        width: 90%;
+        padding: 12px 25px;
+        font-size: 1em;
+    }
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 1em;
+    }
+
+    .button {
+        width: 100%;
+        padding: 10px 20px;
+    }
+}
+
+/* Navbar Styling */
+nav {
+    background-color: #2c3e50;
+    padding: 10px 0;
+}
+
+nav ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav ul li {
+    margin: 0;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.2em;
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+nav ul li a:hover {
+    background-color: #34495e;
+}
+
+/* Menggunakan font Google */
+body {
+    font-family: 'Roboto', sans-serif;
+}
+
+/* Menambahkan ikon di navbar */
+nav ul li a::before {
+    margin-right: 8px;
+}
+
+nav ul li:nth-child(1) a::before {
+    content: '\f015';
+    /* Ikon rumah (home) */
+    font-family: 'Font Awesome 5 Free';
+    font-weight: 900;
+}
+
+nav ul li:nth-child(2) a::before {
+    content: '\f02d';
+    /* Ikon buku */
+}
+
+nav ul li:nth-child(3) a::before {
+    content: '\f05a';
+    /* Ikon informasi */
+}
+
+nav ul li:nth-child(4) a::before {
+    content: '\f0e0';
+    /* Ikon telepon */
+}
+
+
+.button {
+    background-color: #2c3e50;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    width: 80%;
+    font-size: 1.1em;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.button:hover {
+    background-color: #34495e;
+    transform: scale(1.1);
+
+}
+
+/* Styling Carousel */
+#carousel {
+    margin: 20px 0;
+}
+
+.carousel-container {
+    width: 80%;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.carousel {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}
+
+.carousel img {
+    width: 20%;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.carousel-container:hover .carousel {
+    animation: hover 4s infinite;
+}
+
+/* Animasi untuk carousel */
+@keyframes scrollCarousel {
+    0% {
+        transform: translateX(0);
+    }
+
+    33% {
+        transform: translateX(-100%);
+    }
+
+    66% {
+        transform: translateX(-200%);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+}
+
+/* Modal Styling */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+    overflow: auto;
+    padding-top: 60px;
+}
+
+.modal-content {
+    background-color: #fff;
+    margin: 5% auto;
+    padding: 20px;
+    border: 1px solid #888;
+    width: 80%;
+    max-width: 600px;
+    border-radius: 8px;
+}
+
+.close {
+    color: #aaa;
+    font-size: 28px;
+    font-weight: bold;
+    position: absolute;
+    top: 10px;
+    right: 25px;
+}
+
+.close:hover,
+.close:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+cari materi #search {
+    text-align: center;
+    margin-top: 40px;
+}
+
+#search-input {
+    padding: 10px;
+    font-size: 1em;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 300px;
+}
+
+#search-results {
+    list-style-type: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+#search-results li {
+    padding: 10px;
+    background-color: #f1f1f1;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+
+tentang kami #about-us {
+    text-align: center;
+    margin: 40px;
+}
+
+.about-card {
+    opacity: 0;
+    transform: translateY(100px);
+    transition: opacity 0.5s, transform 0.5s;
+}
+
+.about-card.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Styling gambar */
+.about-card img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+/* Styling teks */
+.about-card p {
+    font-size: 1.1em;
+}
+
+selamat datang di platform kami #hero {
+    position: relative;
+    background: linear-gradient(to right, #2c3e50, #34495e);
+    padding: 80px 0;
+    text-align: center;
+    color: white;
+    animation: moveBackground 10s linear infinite;
+}
+
+@keyframes moveBackground {
+    0% {
+        background-position: 0 0;
+    }
+
+    100% {
+        background-position: 100% 100%;
+    }
+}
+
+.hero-content h1 {
+    font-size: 3em;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 1.2em;
+    margin-bottom: 40px;
+}
+
+.cta-button {
+    padding: 15px 30px;
+    background-color: #f39c12;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    font-size: 1.1em;
+    transition: background-color 0.3s ease;
+}
+
+.cta-button:hover {
+    background-color: #e67e22;
+}
+
+materi terkini #scroll-effect {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.material-card {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: opacity 1s ease, transform 1s ease;
+    background-color: #ecf0f1;
+    margin: 20px;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.material-card.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media (min-width: 768px) {
+    .material-card {
+        width: 45%;
+        display: inline-block;
+        margin: 20px 2.5%;
+    }
+}
+
+hubugi kami
+
+/* Styling untuk formulir kontak */
+#contact {
+    text-align: center;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Judul Formulir */
+#contact h2 {
+    font-size: 2em;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+/* Styling untuk label dan input */
+#contact form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Menambahkan padding dan border radius pada input dan textarea */
+#contact form input,
+#contact form textarea {
+    width: 100%;
+    padding: 12px 20px;
+    font-size: 1em;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+/* Menambahkan sedikit efek focus */
+#contact form input:focus,
+#contact form textarea:focus {
+    outline: none;
+    border-color: #3498db;
+}
+
+/* Placeholder styling */
+#contact form input::placeholder,
+#contact form textarea::placeholder {
+    color: #bbb;
+}
+
+/* Styling tombol Kirim */
+#contact form button {
+    width: 100%;
+    padding: 14px;
+    font-size: 1.1em;
+    color: white;
+    background-color: #3498db;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+/* Efek hover pada tombol */
+#contact form button:hover {
+    background-color: #2980b9;
+}
+
+/* Responsivitas pada perangkat kecil */
+@media (max-width: 768px) {
+    #contact form {
+        width: 90%;
+    }
+
+    #contact h2 {
+        font-size: 1.8em;
+    }
+
+    #contact form button {
+        font-size: 1em;
+    }
+}
+
+formulir kontak
+
+/* Styling untuk formulir kontak */
+#contact {
+    text-align: center;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    margin: 0 auto;
+    position: fixed;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    /* Memposisikan formulir di tengah */
+    width: 100%;
+    z-index: 1000;
+    /* Agar tetap di atas elemen lain */
+}
+
+/* Judul Formulir */
+#contact h2 {
+    font-size: 2em;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+/* Styling untuk label dan input */
+#contact form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Menambahkan padding dan border radius pada input dan textarea */
+#contact form input,
+#contact form textarea {
+    width: 100%;
+    padding: 12px 20px;
+    font-size: 1em;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+/* Menambahkan sedikit efek focus */
+#contact form input:focus,
+#contact form textarea:focus {
+    outline: none;
+    border-color: #3498db;
+}
+
+/* Placeholder styling */
+#contact form input::placeholder,
+#contact form textarea::placeholder {
+    color: #bbb;
+}
+
+/* Styling tombol Kirim */
+#contact form button {
+    width: 100%;
+    padding: 14px;
+    font-size: 1.1em;
+    color: white;
+    background-color: #3498db;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+/* Efek hover pada tombol */
+#contact form button:hover {
+    background-color: #2980b9;
+}
+
+/* Responsivitas pada perangkat kecil */
+@media (max-width: 768px) {
+    #contact form {
+        width: 90%;
+    }
+
+    #contact h2 {
+        font-size: 1.8em;
+    }
+
+    #contact form button {
+        font-size: 1em;
+    }
+}
+
+pilihan muqoro
+
+/* Styling untuk daftar pilihan */
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+ul li {
+    margin: 15px 0;
+}
+
+/* Styling tombol */
+.button {
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    background-color: #022035;
+    padding: 15px 30px;
+    font-size: 1.2em;
+    border-radius: 10px;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+/* Efek hover pada tombol */
+.button:hover {
+    background-color: #335266;
+    transform: scale(1.05);
+    /* Membesarkan sedikit tombol */
+}
+
+/* Responsivitas pada perangkat kecil */
+@media (max-width: 768px) {
+    .button {
+        font-size: 1em;
+        padding: 10px 20px;
+    }
+}

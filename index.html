@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="id">
+
+
+<head>
+    <meta name="google-site-verification" content="OJVQZ6NQmECSlnFh5-W-VzE_2XiUTdTO_baKj3LlGIM" />
+
+    <script>
+        const form = document.getElementById('contact-form');
+
+        form.addEventListener('submit', function (event) {
+            event.preventDefault();
+
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const message = document.getElementById('message').value;
+
+            if (!name || !email || !message) {
+                alert('Semua kolom harus diisi!');
+            } else {
+                alert('Pesan berhasil dikirim!');
+                form.reset();
+            }
+        });
+
+        const materialCards = document.querySelectorAll('.material-card');
+
+        const options = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, options);
+
+        materialCards.forEach(card => {
+            observer.observe(card);
+        });
+
+        const modal = document.getElementById("modal");
+        const closeBtn = document.querySelector(".close");
+
+        // Buka modal
+        function openModal() {
+            modal.style.display = "block";
+        }
+
+        // Tutup modal
+        closeBtn.onclick = function () {
+            modal.style.display = "none";
+        }
+
+        // Tutup modal jika klik di luar area modal
+        window.onclick = function (event) {
+            if (event.target === modal) {
+                modal.style.display = "none";
+            }
+        }
+
+        // Tampilkan modal secara otomatis setelah beberapa detik
+        setTimeout(openModal, 3000);
+    </script>
+
+    <script>
+        let index = 0;
+        const images = document.querySelectorAll('.carousel img');
+        const totalImages = images.length;
+
+        function nextImage() {
+            index = (index + 1) % totalImages;
+            updateCarousel();
+        }
+
+        function updateCarousel() {
+            const offset = -index * 100;
+            document.querySelector('.carousel').style.transform = `translateX(${offset}%)`;
+        }
+
+        setInterval(nextImage, 3000); // Ganti gambar setiap 3 detik
+    </script>
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Platform Pengarsipan Materi Perkuliahan</title>
+        <link rel="stylesheet" href="styles.css">
+        <!-- Google Fonts -->
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+        <!-- Font Awesome -->
+        <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+    </head>
+
+    <link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>terjemah muqoror dan penjelelasan</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <nav>
+        <ul>
+            <li><a href="#">Beranda</a></li>
+            <li><a href="#">Materi</a></li>
+            <li><a href="#">Tentang</a></li>
+            <li><a href="#">Kontak</a></li>
+        </ul>
+    </nav>
+
+    <header>
+        <h2>MALAKAH</h2>
+    </header>
+    <main>
+        <section id="hero">
+            <div class="hero-content">
+                <h1>Selamat Datang di Platform Kami</h1>
+                <p>Temukan materi perkuliahan terbaik disini.</p>
+
+            </div>
+        </section>
+
+        <section id="content">
+            <h2>Selamat Datang di Platform Kami</h2>
+            <p>Temukan materi perkuliahan terbaik disini.</p>
+            <ul>
+                <li><a href="https://drive.google.com/drive/folders/1MX9JCJUkCOPAiqsLCT1LX1y2MxUvgPWr?usp=drive_link/file/d/FILE_ID_USHULUDDIN/view"
+                        target="_blank" class="button">MUQOROR USHULUDDIN</a></li>
+                <li><a href="https://drive.google.com/drive/folders/1J65rU9XWLGPQFFQ5A_qQHcT7lMMaJ2Kj?usp=drive_link/file/d/FILE_ID_SYARIAH/view"
+                        target="_blank" class="button">MUQOROR SYARIAH ISLMIYAH</a></li>
+                <li><a href="https://drive.google.com/drive/folders/1sGSvC1q4DnJN3ttU46TCSMPTZeRBmS8i?usp=drive_link/file/d/FILE_ID_LUGHOH/view"
+                        target="_blank" class="button">MUQOROR
+                        LUGHOH</a></li>
+                <li><a href="https://drive.google.com/drive/folders/1v4w5y6z0rPl2C8D37cso5ZOzrdpYYyiA?usp=drive_link/file/d/FILE_ID_DIRASAT/view"
+                        target="_blank" class="button">MUQOROR DIRASAT ISLAMIYAH</a></li>
+                <li><a href="https://drive.google.com/drive/folders/1hUnoVvlUuvPqtkAELegB5VcCcH_nAtKi?usp=drive_link/file/d/FILE_ID_BIMBEL/view"
+                        target="_blank" class="button">REKAMAN
+                        BIMBEL</a></li>
+            </ul>
+        </section>
+
+
+
+
+
+    </main>
+    <footer>
+        <div id="modal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <h2>Informasi Tambahan</h2>
+                <p>Ini adalah modal pop-up yang dapat digunakan untuk memberikan informasi tambahan.</p>
+            </div>
+        </div>
+
+        <p>&copy; 2026 Platform Pengarsipan Materi Perkuliahan | Dibuat oleh izul haq</p>
+    </footer>
+
+</body>
+
+</html>
